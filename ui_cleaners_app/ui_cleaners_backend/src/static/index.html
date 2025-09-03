@@ -1,0 +1,651 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>U&I Cleaners | Professional Lawn Care, Window Cleaning & Mobile Car Wash</title>
+    <meta name="description" content="U&I Cleaners (Urban and Industrial Cleaners) - Professional lawn care, window cleaning, and mobile car wash services. Book online and get instant quotes!">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar">
+            <a href="#home" class="nav-logo">
+                <i class="fas fa-sparkles logo-icon"></i>
+                <span class="logo-text">U&I Cleaners</span>
+            </a>
+            <ul class="nav-menu">
+                <li class="nav-item"><a href="#services" class="nav-link">Services</a></li>
+                <li class="nav-item"><a href="#booking" class="nav-link">Book Now</a></li>
+                <li class="nav-item"><a href="#gallery" class="nav-link">Gallery</a></li>
+                <li class="nav-item"><a href="#about" class="nav-link">About</a></li>
+                <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </nav>
+    </header>
+    
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1>Professional Cleaning Services</h1>
+                    <p class="hero-subtitle">Urban & Industrial Cleaners</p>
+                    <p class="hero-description">Your trusted partner for lawn care, window cleaning, and mobile car wash services. Professional quality, reliable service, competitive prices.</p>
+                    <div class="hero-buttons">
+                        <a href="#booking" class="cta-button primary">Book Service Now</a>
+                        <a href="#services" class="cta-button secondary">View Services</a>
+                    </div>
+                </div>
+                <div class="hero-features">
+                    <div class="feature-item">
+                        <i class="fas fa-mobile-alt"></i>
+                        <span>Mobile Service</span>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fas fa-clock"></i>
+                        <span>Flexible Scheduling</span>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fas fa-shield-alt"></i>
+                        <span>Insured & Bonded</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="content-section">
+            <div class="container">
+                <h2>Our Professional Services</h2>
+                <p class="section-subtitle">We provide comprehensive cleaning services for residential and commercial properties</p>
+                
+                <div class="services-grid">
+                    <!-- Lawn Care Service -->
+                    <div class="service-card" data-service="lawn-care">
+                        <div class="service-icon">
+                            <i class="fas fa-seedling"></i>
+                        </div>
+                        <h3>Lawn Care & Garden Maintenance</h3>
+                        <p class="service-description">Professional lawn mowing, edging, trimming, weeding, and complete garden maintenance to keep your outdoor spaces pristine.</p>
+                        <div class="service-features">
+                            <ul>
+                                <li><i class="fas fa-check"></i> Lawn mowing & edging</li>
+                                <li><i class="fas fa-check"></i> Hedge trimming & pruning</li>
+                                <li><i class="fas fa-check"></i> Weed removal & garden cleanup</li>
+                                <li><i class="fas fa-check"></i> Seasonal maintenance</li>
+                            </ul>
+                        </div>
+                        <div class="service-pricing">
+                            <span class="price-range">Starting from $80</span>
+                            <span class="price-note">per visit</span>
+                        </div>
+                        <button class="service-cta" onclick="openBookingForm('lawn-care')">Request Quote</button>
+                    </div>
+
+                    <!-- Window Cleaning Service -->
+                    <div class="service-card featured" data-service="window-cleaning">
+                        <div class="service-badge">Most Popular</div>
+                        <div class="service-icon">
+                            <i class="fas fa-spray-can"></i>
+                        </div>
+                        <h3>Professional Window Cleaning</h3>
+                        <p class="service-description">Crystal clear windows for residential and commercial properties. Interior and exterior cleaning with streak-free results guaranteed.</p>
+                        <div class="service-features">
+                            <ul>
+                                <li><i class="fas fa-check"></i> Interior & exterior cleaning</li>
+                                <li><i class="fas fa-check"></i> Screen cleaning & maintenance</li>
+                                <li><i class="fas fa-check"></i> Sill & frame cleaning</li>
+                                <li><i class="fas fa-check"></i> Commercial & residential</li>
+                            </ul>
+                        </div>
+                        <div class="service-pricing">
+                            <span class="price-range">Starting from $120</span>
+                            <span class="price-note">per service</span>
+                        </div>
+                        <button class="service-cta" onclick="openBookingForm('window-cleaning')">Request Quote</button>
+                    </div>
+
+                    <!-- Mobile Car Wash Service -->
+                    <div class="service-card" data-service="car-wash">
+                        <div class="service-icon">
+                            <i class="fas fa-car"></i>
+                        </div>
+                        <h3>Mobile Car Wash & Detailing</h3>
+                        <p class="service-description">Professional mobile car wash and detailing services. We come to you with all equipment and eco-friendly products.</p>
+                        <div class="service-features">
+                            <ul>
+                                <li><i class="fas fa-check"></i> Exterior wash & wax</li>
+                                <li><i class="fas fa-check"></i> Interior vacuum & cleaning</li>
+                                <li><i class="fas fa-check"></i> Tire & rim cleaning</li>
+                                <li><i class="fas fa-check"></i> Full detailing packages</li>
+                            </ul>
+                        </div>
+                        <div class="service-pricing">
+                            <span class="price-range">Starting from $60</span>
+                            <span class="price-note">per vehicle</span>
+                        </div>
+                        <button class="service-cta" onclick="openBookingForm('car-wash')">Request Quote</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Booking Section -->
+        <section id="booking" class="content-section-dark">
+            <div class="container">
+                <h2>Book Your Service</h2>
+                <p class="section-subtitle">Get an instant quote and schedule your service in just a few clicks</p>
+                
+                <div class="booking-container">
+                    <form id="bookingForm" class="booking-form">
+                        <div class="form-step active" data-step="1">
+                            <h3>Service Information</h3>
+                            <div class="form-group">
+                                <label for="serviceType">Select Service *</label>
+                                <select id="serviceType" name="serviceType" required>
+                                    <option value="">Choose a service...</option>
+                                    <option value="lawn-care">Lawn Care & Garden Maintenance</option>
+                                    <option value="window-cleaning">Professional Window Cleaning</option>
+                                    <option value="car-wash">Mobile Car Wash & Detailing</option>
+                                </select>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="propertyType">Property Type</label>
+                                <select id="propertyType" name="propertyType">
+                                    <option value="residential">Residential</option>
+                                    <option value="commercial">Commercial</option>
+                                </select>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="serviceNotes">Special Requirements or Notes</label>
+                                <textarea id="serviceNotes" name="serviceNotes" rows="3" placeholder="Any specific requirements, access instructions, or additional details..."></textarea>
+                            </div>
+                            
+                            <button type="button" class="form-nav-btn next" onclick="nextStep()">Next Step</button>
+                        </div>
+
+                        <div class="form-step" data-step="2">
+                            <h3>Contact Information</h3>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="firstName">First Name *</label>
+                                    <input type="text" id="firstName" name="firstName" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="lastName">Last Name *</label>
+                                    <input type="text" id="lastName" name="lastName" required>
+                                </div>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="phone">Phone Number *</label>
+                                <input type="tel" id="phone" name="phone" required placeholder="(555) 123-4567">
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="email">Email Address *</label>
+                                <input type="email" id="email" name="email" required placeholder="your@email.com">
+                            </div>
+                            
+                            <div class="form-nav">
+                                <button type="button" class="form-nav-btn prev" onclick="prevStep()">Previous</button>
+                                <button type="button" class="form-nav-btn next" onclick="nextStep()">Next Step</button>
+                            </div>
+                        </div>
+
+                        <div class="form-step" data-step="3">
+                            <h3>Service Location</h3>
+                            <div class="location-options">
+                                <button type="button" class="location-btn" id="useGPS" onclick="getCurrentLocation()">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                    Use My Current Location
+                                </button>
+                                <span class="location-divider">OR</span>
+                                <div class="manual-address">
+                                    <div class="form-group">
+                                        <label for="address">Street Address *</label>
+                                        <input type="text" id="address" name="address" required placeholder="123 Main Street">
+                                    </div>
+                                    <div class="form-row">
+                                        <div class="form-group">
+                                            <label for="city">City *</label>
+                                            <input type="text" id="city" name="city" required>
+                                        </div>
+                                        <div class="form-group">
+                                            <label for="zipCode">ZIP Code *</label>
+                                            <input type="text" id="zipCode" name="zipCode" required>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div id="mapContainer" class="map-container" style="display: none;">
+                                <div id="map" class="map-placeholder">
+                                    <i class="fas fa-map"></i>
+                                    <p>Map will be displayed here</p>
+                                </div>
+                            </div>
+                            
+                            <div class="form-nav">
+                                <button type="button" class="form-nav-btn prev" onclick="prevStep()">Previous</button>
+                                <button type="button" class="form-nav-btn next" onclick="nextStep()">Next Step</button>
+                            </div>
+                        </div>
+
+                        <div class="form-step" data-step="4">
+                            <h3>Schedule Your Service</h3>
+                            <div class="scheduling-container">
+                                <div class="calendar-section">
+                                    <label>Preferred Date *</label>
+                                    <div class="calendar-widget">
+                                        <div class="calendar-header">
+                                            <button type="button" class="calendar-nav" id="prevMonth">&lt;</button>
+                                            <span class="calendar-title" id="calendarTitle">January 2025</span>
+                                            <button type="button" class="calendar-nav" id="nextMonth">&gt;</button>
+                                        </div>
+                                        <div class="calendar-grid" id="calendarGrid">
+                                            <!-- Calendar days will be generated by JavaScript -->
+                                        </div>
+                                    </div>
+                                    <input type="hidden" id="selectedDate" name="selectedDate" required>
+                                </div>
+                                
+                                <div class="time-section">
+                                    <label>Preferred Time *</label>
+                                    <div class="time-slots" id="timeSlots">
+                                        <button type="button" class="time-slot" data-time="08:00">8:00 AM</button>
+                                        <button type="button" class="time-slot" data-time="09:00">9:00 AM</button>
+                                        <button type="button" class="time-slot" data-time="10:00">10:00 AM</button>
+                                        <button type="button" class="time-slot" data-time="11:00">11:00 AM</button>
+                                        <button type="button" class="time-slot" data-time="12:00">12:00 PM</button>
+                                        <button type="button" class="time-slot" data-time="13:00">1:00 PM</button>
+                                        <button type="button" class="time-slot" data-time="14:00">2:00 PM</button>
+                                        <button type="button" class="time-slot" data-time="15:00">3:00 PM</button>
+                                        <button type="button" class="time-slot" data-time="16:00">4:00 PM</button>
+                                        <button type="button" class="time-slot" data-time="17:00">5:00 PM</button>
+                                    </div>
+                                    <input type="hidden" id="selectedTime" name="selectedTime" required>
+                                </div>
+                            </div>
+                            
+                            <div class="form-nav">
+                                <button type="button" class="form-nav-btn prev" onclick="prevStep()">Previous</button>
+                                <button type="button" class="form-nav-btn next" onclick="nextStep()">Review Booking</button>
+                            </div>
+                        </div>
+
+                        <div class="form-step" data-step="5">
+                            <h3>Review & Confirm</h3>
+                            <div class="booking-summary" id="bookingSummary">
+                                <!-- Booking summary will be populated by JavaScript -->
+                            </div>
+                            
+                            <div class="form-group">
+                                <label class="checkbox-label">
+                                    <input type="checkbox" id="termsAccept" name="termsAccept" required>
+                                    <span class="checkmark"></span>
+                                    I agree to the <a href="#" target="_blank">Terms of Service</a> and <a href="#" target="_blank">Privacy Policy</a>
+                                </label>
+                            </div>
+                            
+                            <div class="form-nav">
+                                <button type="button" class="form-nav-btn prev" onclick="prevStep()">Previous</button>
+                                <button type="submit" class="form-nav-btn submit">Confirm Booking</button>
+                            </div>
+                        </div>
+                    </form>
+                    
+                    <div class="booking-progress">
+                        <div class="progress-step active" data-step="1">
+                            <div class="step-number">1</div>
+                            <div class="step-label">Service</div>
+                        </div>
+                        <div class="progress-step" data-step="2">
+                            <div class="step-number">2</div>
+                            <div class="step-label">Contact</div>
+                        </div>
+                        <div class="progress-step" data-step="3">
+                            <div class="step-number">3</div>
+                            <div class="step-label">Location</div>
+                        </div>
+                        <div class="progress-step" data-step="4">
+                            <div class="step-number">4</div>
+                            <div class="step-label">Schedule</div>
+                        </div>
+                        <div class="progress-step" data-step="5">
+                            <div class="step-number">5</div>
+                            <div class="step-label">Confirm</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Before & After Gallery -->
+        <section id="gallery" class="content-section">
+            <div class="container">
+                <h2>Before & After Gallery</h2>
+                <p class="section-subtitle">See the quality of our work through real customer transformations</p>
+                
+                <div class="gallery-filters">
+                    <button class="filter-btn active" data-filter="all">All Services</button>
+                    <button class="filter-btn" data-filter="lawn-care">Lawn Care</button>
+                    <button class="filter-btn" data-filter="window-cleaning">Window Cleaning</button>
+                    <button class="filter-btn" data-filter="car-wash">Car Wash</button>
+                </div>
+                
+                <div class="gallery-grid" id="galleryGrid">
+                    <!-- Gallery items will be populated by JavaScript -->
+                    <div class="gallery-item" data-category="lawn-care">
+                        <div class="before-after-container">
+                            <div class="before-image">
+                                <img src="https://images.unsplash.com/photo-1416879595882-3373a0480b5b?w=400&h=300&fit=crop" alt="Before lawn care">
+                                <span class="image-label">Before</span>
+                            </div>
+                            <div class="after-image">
+                                <img src="https://images.unsplash.com/photo-1542901386-a055c5165d39?w=400&h=300&fit=crop" alt="After lawn care">
+                                <span class="image-label">After</span>
+                            </div>
+                        </div>
+                        <div class="gallery-info">
+                            <h4>Residential Lawn Transformation</h4>
+                            <p>Complete lawn renovation and maintenance</p>
+                        </div>
+                    </div>
+                    
+                    <div class="gallery-item" data-category="window-cleaning">
+                        <div class="before-after-container">
+                            <div class="before-image">
+                                <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400&h=300&fit=crop" alt="Before window cleaning">
+                                <span class="image-label">Before</span>
+                            </div>
+                            <div class="after-image">
+                                <img src="https://images.unsplash.com/photo-1545558014-8692077e9b5c?w=400&h=300&fit=crop" alt="After window cleaning">
+                                <span class="image-label">After</span>
+                            </div>
+                        </div>
+                        <div class="gallery-info">
+                            <h4>Commercial Window Cleaning</h4>
+                            <p>Crystal clear results for office building</p>
+                        </div>
+                    </div>
+                    
+                    <div class="gallery-item" data-category="car-wash">
+                        <div class="before-after-container">
+                            <div class="before-image">
+                                <img src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?w=400&h=300&fit=crop" alt="Before car wash">
+                                <span class="image-label">Before</span>
+                            </div>
+                            <div class="after-image">
+                                <img src="https://images.unsplash.com/photo-1552519507-da3b142c6e3d?w=400&h=300&fit=crop" alt="After car wash">
+                                <span class="image-label">After</span>
+                            </div>
+                        </div>
+                        <div class="gallery-info">
+                            <h4>Mobile Car Detailing</h4>
+                            <p>Complete exterior and interior cleaning</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="upload-section">
+                    <h3>Share Your Experience</h3>
+                    <p>Upload before and after photos of your service to help others see our quality work!</p>
+                    <button class="upload-btn" onclick="openPhotoUpload()">
+                        <i class="fas fa-camera"></i>
+                        Upload Photos
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="content-section-dark">
+            <div class="container">
+                <div class="about-content">
+                    <div class="about-text">
+                        <h2>About U&I Cleaners</h2>
+                        <h3>Urban & Industrial Cleaners</h3>
+                        <p>We are a professional cleaning service company dedicated to providing exceptional lawn care, window cleaning, and mobile car wash services. Our team of experienced professionals takes pride in delivering quality results that exceed our customers' expectations.</p>
+                        
+                        <div class="about-features">
+                            <div class="feature-item">
+                                <i class="fas fa-award"></i>
+                                <div>
+                                    <h4>Professional Excellence</h4>
+                                    <p>Trained and certified cleaning professionals</p>
+                                </div>
+                            </div>
+                            <div class="feature-item">
+                                <i class="fas fa-leaf"></i>
+                                <div>
+                                    <h4>Eco-Friendly Products</h4>
+                                    <p>Safe, environmentally responsible cleaning solutions</p>
+                                </div>
+                            </div>
+                            <div class="feature-item">
+                                <i class="fas fa-handshake"></i>
+                                <div>
+                                    <h4>Satisfaction Guaranteed</h4>
+                                    <p>100% satisfaction guarantee on all our services</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="about-stats">
+                        <div class="stat-item">
+                            <div class="stat-number">500+</div>
+                            <div class="stat-label">Happy Customers</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">3</div>
+                            <div class="stat-label">Years Experience</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">24/7</div>
+                            <div class="stat-label">Customer Support</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="content-section">
+            <div class="container">
+                <h2>Get in Touch</h2>
+                <p class="section-subtitle">Ready to book a service or have questions? We're here to help!</p>
+                
+                <div class="contact-container">
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <div>
+                                <h4>Phone</h4>
+                                <p><a href="tel:+15551234567">(555) 123-4567</a></p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <h4>Email</h4>
+                                <p><a href="mailto:info@uicleaners.com">info@uicleaners.com</a></p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <i class="fab fa-whatsapp"></i>
+                            <div>
+                                <h4>WhatsApp</h4>
+                                <p><a href="https://wa.me/15551234567" target="_blank">Quick Message</a></p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <i class="fas fa-clock"></i>
+                            <div>
+                                <h4>Business Hours</h4>
+                                <p>Mon - Fri: 7:00 AM - 7:00 PM<br>
+                                   Sat: 8:00 AM - 5:00 PM<br>
+                                   Sun: 9:00 AM - 4:00 PM</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <form class="contact-form" id="contactForm">
+                        <h3>Send us a Message</h3>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <input type="text" name="name" placeholder="Your Name" required>
+                            </div>
+                            <div class="form-group">
+                                <input type="email" name="email" placeholder="Your Email" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" name="phone" placeholder="Your Phone Number">
+                        </div>
+                        <div class="form-group">
+                            <select name="subject" required>
+                                <option value="">Select Subject</option>
+                                <option value="general">General Inquiry</option>
+                                <option value="quote">Request Quote</option>
+                                <option value="complaint">Service Issue</option>
+                                <option value="compliment">Compliment</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <textarea name="message" placeholder="Your Message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="cta-button primary">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+    
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <i class="fas fa-sparkles"></i>
+                        <span>U&I Cleaners</span>
+                    </div>
+                    <p>Professional cleaning services for your home and business. Quality work, reliable service, competitive prices.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="#services">Lawn Care</a></li>
+                        <li><a href="#services">Window Cleaning</a></li>
+                        <li><a href="#services">Mobile Car Wash</a></li>
+                        <li><a href="#booking">Book Service</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#gallery">Gallery</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <ul>
+                        <li><i class="fas fa-phone"></i> (555) 123-4567</li>
+                        <li><i class="fas fa-envelope"></i> info@uicleaners.com</li>
+                        <li><i class="fab fa-whatsapp"></i> WhatsApp Support</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 U&I Cleaners (Urban & Industrial Cleaners). All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Photo Upload Modal -->
+    <div id="photoUploadModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closePhotoUpload()">&times;</span>
+            <h3>Upload Before & After Photos</h3>
+            <form id="photoUploadForm" enctype="multipart/form-data">
+                <div class="upload-section">
+                    <div class="upload-area">
+                        <h4>Before Photo</h4>
+                        <div class="file-upload">
+                            <input type="file" id="beforePhoto" name="beforePhoto" accept="image/*" required>
+                            <label for="beforePhoto">
+                                <i class="fas fa-cloud-upload-alt"></i>
+                                <span>Choose Before Photo</span>
+                            </label>
+                        </div>
+                        <div class="preview" id="beforePreview"></div>
+                    </div>
+                    
+                    <div class="upload-area">
+                        <h4>After Photo</h4>
+                        <div class="file-upload">
+                            <input type="file" id="afterPhoto" name="afterPhoto" accept="image/*" required>
+                            <label for="afterPhoto">
+                                <i class="fas fa-cloud-upload-alt"></i>
+                                <span>Choose After Photo</span>
+                            </label>
+                        </div>
+                        <div class="preview" id="afterPreview"></div>
+                    </div>
+                </div>
+                
+                <div class="form-group">
+                    <label for="photoService">Service Type</label>
+                    <select id="photoService" name="photoService" required>
+                        <option value="">Select service...</option>
+                        <option value="lawn-care">Lawn Care</option>
+                        <option value="window-cleaning">Window Cleaning</option>
+                        <option value="car-wash">Car Wash</option>
+                    </select>
+                </div>
+                
+                <div class="form-group">
+                    <label for="photoDescription">Description (Optional)</label>
+                    <textarea id="photoDescription" name="photoDescription" rows="3" placeholder="Describe the work performed..."></textarea>
+                </div>
+                
+                <button type="submit" class="cta-button primary">Upload Photos</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
